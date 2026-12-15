@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Ảnh mẫu, payload kiểm thử và dữ liệu sinh ra: KHÔNG đưa lên repo
+mau/
+data/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.pgm
+*.zip
+
+# Mô hình đã huấn luyện, kết quả thí nghiệm
+*.pt
+*.pth
+*.ckpt
+runs/
+ket-qua/
+
+# Môi trường
+.env
+.DS_Store
+.idea/
+.vscode/

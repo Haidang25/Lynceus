@@ -1,0 +1,10 @@
+# Lớp 1
+yara-python>=4.5
+pillow>=10
+numpy>=1.26
+# Lớp 2 (cài bản CPU nếu máy không có GPU, xem docs/moi-truong-offline.md)
+torch>=2.3
+# Sinh ảnh giấu tin cho thí nghiệm (LSB, S-UNIWARD, nsF5, J-UNIWARD)
+conseal
+# Kiểm thử
+pytest>=8
